@@ -240,11 +240,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7239661}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &14508123 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 588089858486380895, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
-  m_PrefabInstance: {fileID: 1414004087}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &19147210
 GameObject:
   m_ObjectHideFlags: 0
@@ -7024,6 +7019,11 @@ SkinnedMeshRenderer:
     m_Center: {x: -3.5085695, y: 0.08475034, z: -0.17565808}
     m_Extent: {x: 0.10651159, y: 0.18774159, z: 0.45612463}
   m_DirtyAABB: 0
+--- !u!1 &134193310 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1048423619414608607, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+  m_PrefabInstance: {fileID: 1414004087}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &136042592
 GameObject:
   m_ObjectHideFlags: 0
@@ -10735,6 +10735,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 634832269}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &351917525 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 731472225158550469, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+  m_PrefabInstance: {fileID: 1414004087}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &351917528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351917525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86bd0d3098d25db4c9c839739557480b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction.OVR::Oculus.Interaction.Input.HandSkeletonOVR
+--- !u!114 &351917529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351917525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed0a2e20f65a4e53b5e91b16baa3122a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction.UnityXR::Oculus.Interaction.Input.DefaultHandSkeletonProvider
 --- !u!1 &354013560
 GameObject:
   m_ObjectHideFlags: 0
@@ -18703,6 +18732,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 870126189}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &753033058 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2138532827828421494, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+  m_PrefabInstance: {fileID: 1414004087}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &753033061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 753033058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86bd0d3098d25db4c9c839739557480b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction.OVR::Oculus.Interaction.Input.HandSkeletonOVR
+--- !u!114 &753033062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 753033058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed0a2e20f65a4e53b5e91b16baa3122a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction.UnityXR::Oculus.Interaction.Input.DefaultHandSkeletonProvider
 --- !u!1 &757246333
 GameObject:
   m_ObjectHideFlags: 0
@@ -28378,11 +28436,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1007295874}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1008510764 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1383216249607264250, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
-  m_PrefabInstance: {fileID: 1414004087}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1014703421
 GameObject:
   m_ObjectHideFlags: 0
@@ -36509,6 +36562,24 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4148778239110795873, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       insertIndex: 1
       addedObject: {fileID: 1414004090}
+    - targetCorrespondingSourceObject: {fileID: 731472225158550469, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 351917529}
+    - targetCorrespondingSourceObject: {fileID: 731472225158550469, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 351917528}
+    - targetCorrespondingSourceObject: {fileID: 1947938095747358966, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1960592002}
+    - targetCorrespondingSourceObject: {fileID: 1947938095747358966, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1960592001}
+    - targetCorrespondingSourceObject: {fileID: 2138532827828421494, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 753033062}
+    - targetCorrespondingSourceObject: {fileID: 2138532827828421494, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 753033061}
     - targetCorrespondingSourceObject: {fileID: 6147449420076126351, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1341410284}
@@ -42960,10 +43031,10 @@ MonoBehaviour:
       _weight: 1
       _isFoldoutExpanded: 1
       _cameraRig: {fileID: 44044930}
-      _leftHand: {fileID: 1008510764}
-      _rightHand: {fileID: 14508123}
+      _leftHand: {fileID: 1341410281}
+      _rightHand: {fileID: 134193310}
       _moveHandBackToOriginalPosition: 0
-      _maxDisplacementDistance: 0.05
+      _maxDisplacementDistance: 0.1
   _targetProcessorContainers: []
 --- !u!114 &1742263545
 MonoBehaviour:
@@ -48203,6 +48274,35 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1959980090}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1960591998 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1947938095747358966, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+  m_PrefabInstance: {fileID: 1414004087}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1960592001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1960591998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86bd0d3098d25db4c9c839739557480b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction.OVR::Oculus.Interaction.Input.HandSkeletonOVR
+--- !u!114 &1960592002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1960591998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed0a2e20f65a4e53b5e91b16baa3122a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction.UnityXR::Oculus.Interaction.Input.DefaultHandSkeletonProvider
 --- !u!1 &1961693165
 GameObject:
   m_ObjectHideFlags: 0
