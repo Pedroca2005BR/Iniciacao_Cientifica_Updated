@@ -549,6 +549,7 @@ GameObject:
   - component: {fileID: 34037408}
   - component: {fileID: 34037410}
   - component: {fileID: 34037409}
+  - component: {fileID: 34037411}
   m_Layer: 0
   m_Name: CenterEyeAnchor
   m_TagString: MainCamera
@@ -630,6 +631,50 @@ AudioListener:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 34037407}
   m_Enabled: 1
+--- !u!114 &34037411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 34037407}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &35333984
 GameObject:
   m_ObjectHideFlags: 0
@@ -42469,6 +42514,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ch17_nonPBR (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1510652388387417717, guid: 694249b248a36dc45a7636f2501e95b1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1510652388387417717, guid: 694249b248a36dc45a7636f2501e95b1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 1510652388387417717, guid: 694249b248a36dc45a7636f2501e95b1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2803318976240490062, guid: 694249b248a36dc45a7636f2501e95b1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2803318976240490062, guid: 694249b248a36dc45a7636f2501e95b1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.292
+      objectReference: {fileID: 0}
+    - target: {fileID: 2803318976240490062, guid: 694249b248a36dc45a7636f2501e95b1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -42836,7 +42905,7 @@ MonoBehaviour:
   _providedSkeletonType: 1
   _validBodyTrackingDelay: 0.25
   _debugDrawSkeleton: 0
-  _debugSkeletonColor: {r: 1, g: 1, b: 1, a: 1}
+  _debugSkeletonColor: {r: 0, g: 0.032790184, b: 1, a: 1}
   _enableAIMotionSynthesizer: 0
   _aiMotionSynthesizerConfig:
     Config: {fileID: 0}
@@ -43033,8 +43102,8 @@ MonoBehaviour:
       _cameraRig: {fileID: 44044930}
       _leftHand: {fileID: 1341410281}
       _rightHand: {fileID: 134193310}
-      _moveHandBackToOriginalPosition: 0
-      _maxDisplacementDistance: 0.1
+      _moveHandBackToOriginalPosition: 1
+      _maxDisplacementDistance: 0.402
   _targetProcessorContainers: []
 --- !u!114 &1742263545
 MonoBehaviour:

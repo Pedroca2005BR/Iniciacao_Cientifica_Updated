@@ -62,13 +62,18 @@ public class SnapInteractableVisuals_Phantom : MonoBehaviour
     }
 
     // ---------- eventos do jogo ----------
+    private readonly Dictionary<EPIIdentifier, int> _holds = new();
+
     private void OnItemPickedUp(object obj)
     {
         var item = obj as EPIIdentifier;
         if (item == null || item.epiType != type) return;
-        if (_ghosts.ContainsKey(item)) return;
 
-        _ghosts[item] = BuildGhost(item);
+        _holds[item] = _holds.TryGetValue(item, out var n) ? n + 1 : 1;
+
+        if (!_ghosts.ContainsKey(item))
+            _ghosts[item] = BuildGhost(item);
+
         UpdateSnapEnabled();
         RefreshVisuals();
     }
@@ -76,13 +81,18 @@ public class SnapInteractableVisuals_Phantom : MonoBehaviour
     private void OnItemDropped(object obj)
     {
         var item = obj as EPIIdentifier;
-        if (item == null || !_ghosts.TryGetValue(item, out var ghost)) return;
+        if (item == null || !_holds.TryGetValue(item, out var n)) return;
 
-        if (ghost.go != null) Destroy(ghost.go);
-        _ghosts.Remove(item);
+        if (n > 1) { _holds[item] = n - 1; return; }   // outra mão ainda segura
 
+        _holds.Remove(item);
+        if (_ghosts.TryGetValue(item, out var ghost))
+        {
+            if (ghost.go != null) Destroy(ghost.go);
+            _ghosts.Remove(item);
+        }
         RefreshVisuals();
-        UpdateSnapEnabled();   // não desativa na hora: espera o snap acontecer
+        UpdateSnapEnabled();
     }
 
     // ---------- eventos do snap ----------
